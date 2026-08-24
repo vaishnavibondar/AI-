@@ -1,0 +1,37 @@
+PS C:\Users\admin> swipl
+Welcome to SWI-Prolog (threaded, 32 bits, version 8.0.3)
+SWI-Prolog comes with ABSOLUTELY NO WARRANTY. This is free software.
+Please run ?- license. for legal details.
+
+For online help and background, visit http://www.swi-prolog.org
+For built-in help, use ?- help(Topic). or ?- apropos(Word).
+
+1 ?- male(ram).
+ERROR: Undefined procedure: male/1 (DWIM could not correct goal)
+2 ?- ['C:/Users/admin/OneDrive/Pictures/Screenshots/Downloads/vaishnavi_1782026.pl'].
+true.
+
+3 ?- male(ram).
+true.
+
+4 ?- parent(X,Y).
+X = tukaram,
+Y = ram ;
+X = tukaram,
+Y = neha ;
+X = sunita,
+Y = ram ;
+X = sunita,
+Y = neha.
+
+5 ?- mother(X,ram).
+X = sunita .
+
+6 ?- female(neha). 
+true.
+
+7 ?- father(tukaram,Y).
+Y = ram ;
+Y = neha.
+
+8 ?- 
