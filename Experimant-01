@@ -1,0 +1,49 @@
+male(tukaram).
+male(vinayak).
+male(ishwar).
+
+female(ashwini).
+female(skuntala).
+female(vaishnavi).
+
+parent1(vinayak,tukaram).
+parent1(skuntala,tukaram).
+
+parent2(tukaram,vaishnavi).
+parent2(tukaram,ishwar).
+
+parent3(ashwini,vaishnavi).
+parent3(ashwini,ishwar).
+
+parent4(vinayak,ashwini).
+parent4(skuntala,ashwini).
+
+parent5(vinayak,vaishnavi).
+parent5(vinayak,ishwar).
+
+parent6(skuntala,vaishnavi).
+parent6(skuntala,ishwar).
+
+son(X,Y) :-
+ male(Y),
+ parent1(X,Y).
+
+daughterinlaw(X,Y) :-
+ female(Y),
+  parent4(X,Y).
+
+father(X,Y) :-
+ male(X),
+ parent2(X,Y).
+
+mother(X,Y):-
+ female(X),
+ parent3(X,Y).
+
+grandfather(X,Y) :-
+ male(X),
+ parent5(X,Y).
+
+grandmother(X,Y) :-
+ female(X),
+ parent6(X,Y).  
