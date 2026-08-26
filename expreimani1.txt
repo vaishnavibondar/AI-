@@ -1,0 +1,69 @@
+1 ?- ['C:/Users/HP/Downloads/Experimant-01'].
+true.
+
+2 ?- male(tukaram).
+true.
+
+3 ?- male(rahul).
+false.
+
+4 ?- female(vaishnavi).
+true.
+
+5 ?- son(X,Y).
+X = vinayak,
+Y = tukaram ;
+X = skuntala,
+Y = tukaram .
+
+6 ?- daughterinlaw(X,Y).
+X = vinayak,
+Y = ashwini ;
+X = skuntala,
+Y = ashwini .
+
+7 ?- grandfather(X,Y).
+X = vinayak,
+Y = vaishnavi ;
+X = vinayak,
+Y = ishwar .
+
+8 ?- grandmother(X,Y).
+X = skuntala,
+Y = vaishnavi ;
+X = skuntala,
+Y = ishwar .
+
+9 ?- father(X,Y).
+X = tukaram,
+Y = vaishnavi ;
+X = tukaram,
+Y = ishwar .
+
+10 ?- mother(X,Y).
+X = ashwini,
+Y = vaishnavi ;
+X = ashwini,
+Y = ishwar .
+
+11 ?- son(skuntala,Y).
+Y = Tukaram
+
+12 ?- parent6(X,Y).
+X = skuntala,
+Y = vaishnavi ;
+X = skuntala,
+Y = ishwar.
+
+13 ?- father(X,vaishnavi).
+X = tukaram .
+
+14 ?- grandmother(X,vaishnavi).
+X = skuntala .
+
+15 ?- parent1(X,tukaram).
+X = vinayak ;
+X = skuntala.
+
+16 ?- parent3(X,vaishnavi).
+X = ashwini.
